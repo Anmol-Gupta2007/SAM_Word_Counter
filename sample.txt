@@ -1,0 +1,2 @@
+Python is a simple programming language.
+It is easy to learn and use.
